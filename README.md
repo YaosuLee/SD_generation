@@ -1,9 +1,10 @@
 # SD_generation
 
 ## Install environment
+---
 ```bash
 conda env create -f environment.yml
-
+---
 ## Train SDXL
 Change the data path (export TRAIN_DIR=datapath) in full_finetune_SDXL.sh 
 ```bash
